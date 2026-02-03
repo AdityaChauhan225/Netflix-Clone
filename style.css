@@ -1,0 +1,159 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html ,body{
+    height: 100%;
+    width: 100%;
+    background-color: #141414;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.wrapper{
+    height: 100%;
+    width: 100%;
+    color: #fafafa;
+}
+
+nav{
+    height: 7vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fafafa;
+    padding: 20px;
+    position: fixed;
+    z-index: 999;
+}
+
+.navb{
+    gap: 10px;
+    color: #878787;
+    font-size: 20px;
+    display: flex;
+}
+
+.navb .H{
+    color: #fafafa;
+}
+
+.navr{
+    display: flex;
+    gap: 10px;
+}
+
+nav img{
+    height: 300%;
+    object-fit: cover;
+}
+
+
+.hero{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    flex-direction: column;
+}
+
+.videoContainer{
+    height: 80vh;
+    width: 100%;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+}
+.videoContainer video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.overlay{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: #3c39392b;
+    padding-left: 20px;
+    padding-top: 100px;
+    line-height: 2;
+    font-size: 25px;
+}
+.overlay p{
+    font-weight: 300;
+    color: #ebebeb;
+}  
+.secondtext{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.thirdtext{
+    font-size: 18px;
+    width: 50%;
+    margin-bottom: 20px;
+}
+.video-overlay p span{
+    color: white;
+}
+.video-overlay h1{
+    color: #FAFEFD;
+    letter-spacing: 5px;
+}
+.button-group{
+    display: flex;
+    gap: 20px;
+}
+.button-group button{
+   padding: 10px 30px;
+   border-radius: 50px;
+   border: none;
+   display: flex;
+   background-color: #FAFEFD;
+   gap: 5px;
+}
+.button-group .glass{
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.349); 
+    color: #B3B5B7;  
+}
+
+
+.PopularVid{
+    height: 30vh;
+    width: 100%;
+    margin-top: -10%;   
+    margin-bottom: 150px;
+    position: relative; 
+    z-index: 9999;
+    color: #fafafa;
+    padding-left: 40px;
+    padding-right: 20px;
+}
+.videosct{
+    height: 160px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-top: 10px;
+}
+.videos{
+    height: 150px;
+    width: 300px;
+    background-color: brown;
+    flex-shrink:0 ;
+    overflow: hidden;
+    border-radius: 20px;
+}
+.videosct img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
